@@ -16,7 +16,7 @@
   "nav": {
     "brand": "Sobi",
     "brandSuffix": "Professionelle",
-    "tagline": "Schönheit & Pflege",
+    "tagline": "Skin & Care",
     "brandAria": "Sobi Professionelle — Startseite",
     "openMenuAria": "Menü öffnen",
     "links": {
@@ -60,7 +60,7 @@
       },
       "waxing": {
         "name": "Waxing",
-        "description": "Saubere, angenehme Haarentfernung von Anfang bis Ende."
+        "description": "Saubere Haarentfernung von Anfang bis Ende."
       }
     },
     "itemCount": "{count} Behandlungen",
@@ -104,7 +104,7 @@
   "priceList": {
     "heading": "Preisliste",
     "subheading": "Von schnellen Zusatzbehandlungen bis zu unseren Signature-Programmen — hier finden Sie unser gesamtes Leistungsangebot.",
-    "note": "Gültig ab Februar 2026",
+    "note": "Preise gültig ab 26. Dezember.",
     "fromPrefix": "ab",
     "pageOf": "Seite {current} von {total}",
     "backToContents": "Zurück zum Inhaltsverzeichnis",
@@ -134,10 +134,6 @@
         "name": "Expert Cleans Pro-System",
         "description": "Double Dimension Cleansing System — Doppelreinigungs-System, sanfte Oberflächen- und Tiefenreinigung. Reinigung, Peeling je nach Hautbedarf (Enzym- oder Fruchtsäurepeeling), Dampf, Ausreinigen, Maske, Abschlusspflege. Geeignet: alle Hauttypen, unreine Haut."
       },
-      "clearBalance": {
-        "name": "Clear Balance",
-        "description": "Speziell entwickelte Tiefenreinigung, um die drei Hauptursachen von Hautunreinheiten zu normalisieren. Geeignet: Hyperkeratose, Hyperseborrhoe und infektanfällige Haut."
-      },
       "aquatermRecovery": {
         "name": "Aquaterm Recovery",
         "description": "Stabilisierende und ausgleichende Gesichtsbehandlung, speziell für sensible Haut. Beugt Rötungen und Schwellungen vor. Alle Produkte der Aquaterm-Serie werden mit Mineral-Thermalwasser aus der Quelle Salies-de-Béarn hergestellt. Geeignet: alle Hauttypen, auch für Couperose oder leicht reagierende Haut."
@@ -148,7 +144,7 @@
       },
       "powerHyaluronicEyeContour": {
         "name": "Power Hyaluronic – HA Eye Contour",
-        "description": "Augenbehandlung zur Verjüngung der Augenkontur, Lifting-Effekt der Augenlider, wirkt den Falten der Augenkontur entgegen. Reduziert Tränensäcke, stärkt und pflegt die Wimpern."
+        "description": "Augenbehandlung zur Verjüngung der Augenkontur, Lifting-Effekt der Augenlider, wirkt den Falten der Augenkontur entgegen. Reduziert Tränensäcke, stärkt und pflegt die Wimpern. Auch als Zusatz zu einer anderen Behandlung um €40 erhältlich."
       },
       "powerCPlus": {
         "name": "Power C+ (Brightening Antioxidant)",
@@ -181,6 +177,10 @@
       "intensivAmpullen": {
         "name": "Intensiv-Ampullen",
         "description": "Uniqcure-Hitech-Konzentrate — hochkonzentrierte Wirkstoffe, angepasst an die unterschiedlichsten Bedürfnisse der Haut."
+      },
+      "powerHyaluronicEyeContourAddOn": {
+        "name": "Power Hyaluronic – HA Eye Contour (Zusatzbehandlung)",
+        "description": "Die HA Eye Contour Behandlung als Ergänzung zu einer anderen Behandlung."
       },
       "eyeContourPatches": {
         "name": "Augenkonturen-Patches Express-Pflege",

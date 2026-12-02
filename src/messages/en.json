@@ -16,7 +16,7 @@
   "nav": {
     "brand": "Sobi",
     "brandSuffix": "Professionelle",
-    "tagline": "Beauty & Care",
+    "tagline": "Skin & Care",
     "brandAria": "Sobi Professionelle — home",
     "openMenuAria": "Open menu",
     "links": {
@@ -60,7 +60,7 @@
       },
       "waxing": {
         "name": "Waxing",
-        "description": "Clean, comfortable waxing, start to finish."
+        "description": "Clean waxing, start to finish."
       }
     },
     "itemCount": "{count} treatments",
@@ -104,7 +104,7 @@
   "priceList": {
     "heading": "Full Menu & Pricing",
     "subheading": "From quick add-ons to our signature programs — everything we offer, in one place.",
-    "note": "Valid from February 2026",
+    "note": "Prices valid from December 26.",
     "fromPrefix": "from",
     "pageOf": "Page {current} of {total}",
     "backToContents": "Back to contents",
@@ -134,10 +134,6 @@
         "name": "Expert Cleans Pro-System",
         "description": "Double Dimension Cleansing System — a gentle surface and deep cleanse. Cleansing, an enzyme or fruit-acid peel suited to your skin, steam, extraction, mask, and finishing care. Suited to all skin types, especially congested skin."
       },
-      "clearBalance": {
-        "name": "Clear Balance",
-        "description": "A specially developed deep cleanse that targets the three main causes of blemished skin. Suited to hyperkeratosis, excess oil production, and infection-prone skin."
-      },
       "aquatermRecovery": {
         "name": "Aquaterm Recovery",
         "description": "A stabilizing, balancing facial for sensitive skin that guards against redness and swelling. Every Aquaterm product is made with mineral thermal water from the Salies-de-Béarn spring. Suited to all skin types, including couperose or easily reactive skin."
@@ -148,7 +144,7 @@
       },
       "powerHyaluronicEyeContour": {
         "name": "Power Hyaluronic – HA Eye Contour",
-        "description": "An eye treatment that rejuvenates the eye contour with a lifting effect on the eyelids and works against contour wrinkles. Reduces under-eye bags and strengthens and nourishes the lashes."
+        "description": "An eye treatment that rejuvenates the eye contour with a lifting effect on the eyelids and works against contour wrinkles. Reduces under-eye bags and strengthens and nourishes the lashes. Available as an add-on to another treatment for €40."
       },
       "powerCPlus": {
         "name": "Power C+ (Brightening Antioxidant)",
@@ -181,6 +177,10 @@
       "intensivAmpullen": {
         "name": "Intensive Ampoules",
         "description": "Uniqcure Hi-Tech concentrates — highly concentrated actives, matched to your skin's specific needs."
+      },
+      "powerHyaluronicEyeContourAddOn": {
+        "name": "Power Hyaluronic – HA Eye Contour (add-on)",
+        "description": "The HA Eye Contour treatment, added on to another treatment."
       },
       "eyeContourPatches": {
         "name": "Eye Contour Patches — Express Care",

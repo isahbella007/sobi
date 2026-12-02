@@ -57,8 +57,8 @@ export const pricingCategories = [
   {
     id: "skincare",
     items: [
-      { id: "expertCleansProSystem", price: "€90" },
-      { id: "aquatermRecovery", price: "€105" },
+      { id: "expertCleansProSystem", price: "€95" },
+      { id: "aquatermRecovery", price: "€120" },
       { id: "powerRetinol", price: "€115" },
     ],
   },
@@ -81,8 +81,8 @@ export const pricingCategories = [
   {
     id: "waxing",
     items: [
-      { id: "lowerLegKnee", price: "€29" },
-      { id: "bikini", price: "€23" },
+      { id: "lowerLegKnee", price: "€30" },
+      { id: "bikini", price: "€25" },
       { id: "upperLip", price: "€15" },
     ],
   },
@@ -107,16 +107,15 @@ export const priceListCategories: PriceListCategory[] = [
       {
         id: "cleansing",
         items: [
-          { id: "expertCleansProSystem", price: "€90" },
-          { id: "clearBalance", price: "€85" },
+          { id: "expertCleansProSystem", price: "€95" },
         ],
       },
       {
         id: "hydration",
         items: [
-          { id: "aquatermRecovery", price: "€105" },
-          { id: "powerHyaluronicDynamic", price: "€110" },
-          { id: "powerHyaluronicEyeContour", price: "€70" },
+          { id: "aquatermRecovery", price: "€120" },
+          { id: "powerHyaluronicDynamic", price: "€125" },
+          { id: "powerHyaluronicEyeContour", price: "€80" },
         ],
       },
       {
@@ -136,9 +135,9 @@ export const priceListCategories: PriceListCategory[] = [
       {
         id: "menTreatments",
         items: [
-          { id: "intensiveHydratingTreatment", price: "€85" },
-          { id: "expressEnergizingTreatment", price: "€85" },
-          { id: "bacialBackTreatment", price: "€86" },
+          { id: "intensiveHydratingTreatment", price: "€90" },
+          { id: "expressEnergizingTreatment", price: "€90" },
+          { id: "bacialBackTreatment", price: "€85" },
         ],
       },
       {
@@ -146,6 +145,7 @@ export const priceListCategories: PriceListCategory[] = [
         items: [
           { id: "intensivAmpullen", price: "€17", fromPrice: true },
           { id: "eyeContourPatches", price: "€17" },
+          { id: "powerHyaluronicEyeContourAddOn", price: "€40" },
           { id: "diamondPeel", price: "€58" },
           { id: "ultrasoundTreatment", price: "€23" },
           { id: "faceMassage", price: "€23" },
@@ -202,20 +202,20 @@ export const priceListCategories: PriceListCategory[] = [
           { id: "upperLip", price: "€15" },
           { id: "chin", price: "€15" },
           { id: "cheeks", price: "€15" },
-          { id: "underarm", price: "€19" },
+          { id: "underarm", price: "€20" },
           { id: "forearm", price: "€26" },
           { id: "upperArm", price: "€26" },
-          { id: "lowerLegKnee", price: "€29" },
-          { id: "upperLeg", price: "€29" },
-          { id: "bikini", price: "€23" },
+          { id: "lowerLegKnee", price: "€30" },
+          { id: "upperLeg", price: "€30" },
+          { id: "bikini", price: "€25" },
         ],
       },
       {
         id: "men",
         items: [
-          { id: "backNeck", price: "€53" },
-          { id: "chest", price: "€29" },
-          { id: "belly", price: "€29" },
+          { id: "backNeck", price: "€50" },
+          { id: "chest", price: "€30" },
+          { id: "belly", price: "€30" },
         ],
       },
     ],
